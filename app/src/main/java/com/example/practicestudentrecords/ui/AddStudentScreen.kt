@@ -46,7 +46,7 @@ fun AddStudentScreen(
             OutlinedTextField(
                 value = name,
                 onValueChange = { name = it },
-                label = { Text("Full Name") },
+                label = { Text("Enter Full Name") },
                 modifier = Modifier.fillMaxWidth(),
                 singleLine = true
             )
