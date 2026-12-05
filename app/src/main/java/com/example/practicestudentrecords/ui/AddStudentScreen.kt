@@ -54,7 +54,7 @@ fun AddStudentScreen(
             OutlinedTextField(
                 value = course,
                 onValueChange = { course = it },
-                label = { Text("Course") },
+                label = { Text("Enter Course") },
                 modifier = Modifier.fillMaxWidth(),
                 singleLine = true
             )
@@ -62,7 +62,7 @@ fun AddStudentScreen(
             OutlinedTextField(
                 value = yearLevel,
                 onValueChange = { yearLevel = it },
-                label = { Text("Year Level") },
+                label = { Text("Enter Year Level") },
                 modifier = Modifier.fillMaxWidth(),
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
                 singleLine = true
